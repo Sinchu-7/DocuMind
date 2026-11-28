@@ -1,0 +1,3 @@
+﻿# Create auth router (auth_router.py) placeholder
+
+Placeholder implementation for Create auth router (auth_router.py) placeholder.
