@@ -1,0 +1,3 @@
+﻿# Add embedding generation wrapper (embedder.py)
+
+Placeholder implementation for Add embedding generation wrapper (embedder.py).
