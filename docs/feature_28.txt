@@ -1,0 +1,3 @@
+﻿# Implement retrieval filtering stub
+
+Placeholder implementation for Implement retrieval filtering stub.
