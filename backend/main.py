@@ -1,7 +1,7 @@
 from fastapi import FastAPI
 from fastapi.responses import JSONResponse
-from .auth import auth_router
-from .documents import documents_router
+from .routers.auth_router import router as auth_router
+from .routers.documents_router import router as documents_router
 
 app = FastAPI(title="DocuMind Backend", version="0.1.0")
 
