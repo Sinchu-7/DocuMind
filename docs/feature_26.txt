@@ -1,0 +1,3 @@
+﻿# Create vector store initialization script
+
+Placeholder implementation for Create vector store initialization script.
