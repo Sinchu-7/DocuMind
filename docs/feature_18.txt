@@ -1,0 +1,3 @@
+﻿# Create page-level extraction logic stub
+
+Placeholder implementation for Create page-level extraction logic stub.
