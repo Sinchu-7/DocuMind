@@ -1,0 +1,3 @@
+﻿# Add PDF validation helper (pdf_validator.py)
+
+Placeholder implementation for Add PDF validation helper (pdf_validator.py).
