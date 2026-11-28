@@ -1,0 +1,3 @@
+﻿# Create clickable citation component (CitationLink.tsx)
+
+Placeholder implementation for Create clickable citation component (CitationLink.tsx).
