@@ -1,0 +1,3 @@
+﻿# Create dashboard page placeholder (Dashboard.tsx)
+
+Placeholder implementation for Create dashboard page placeholder (Dashboard.tsx).
