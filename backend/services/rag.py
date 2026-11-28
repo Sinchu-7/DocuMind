@@ -6,9 +6,7 @@ from backend.services.text_processing import clean_text, chunk_text
 from backend.services.embeddings import embed_batch
 from backend.services.vector_store import upsert_chunks, similarity_search
 
-# Placeholder LLM function – replace with real LLM integration later
-def call_llm(prompt: str) -> str:
-    return f"LLM response to: {prompt}"
+from .llm import call_llm
 
 def ingest_document(pdf_path: str, source_name: str = "unknown") -> List[str]:
     """Extract, clean, chunk, embed, and store a PDF document.
