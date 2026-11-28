@@ -1,0 +1,3 @@
+﻿# Add chunk overlap configuration
+
+Placeholder implementation for Add chunk overlap configuration.
