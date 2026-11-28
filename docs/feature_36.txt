@@ -1,0 +1,3 @@
+﻿# Implement multi-document query support
+
+Placeholder implementation for Implement multi-document query support.
