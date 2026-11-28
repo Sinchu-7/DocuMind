@@ -1,0 +1,3 @@
+﻿# Create user model schema (user_model.py)
+
+Placeholder implementation for Create user model schema (user_model.py).
