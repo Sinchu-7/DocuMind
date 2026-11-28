@@ -1,0 +1,3 @@
+﻿# Configure SentenceTransformer model stub
+
+Placeholder implementation for Configure SentenceTransformer model stub.
