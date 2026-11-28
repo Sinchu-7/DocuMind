@@ -1,0 +1,3 @@
+﻿# Add user profile page placeholder (Profile.tsx)
+
+Placeholder implementation for Add user profile page placeholder (Profile.tsx).
