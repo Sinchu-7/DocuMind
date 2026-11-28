@@ -1,0 +1,3 @@
+﻿# Add ChromaDB client wrapper (chromadb_client.py)
+
+Placeholder implementation for Add ChromaDB client wrapper (chromadb_client.py).
