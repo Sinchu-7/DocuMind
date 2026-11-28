@@ -1,0 +1,3 @@
+﻿# Add CONTRIBUTING guidelines
+
+Placeholder implementation for Add CONTRIBUTING guidelines.
