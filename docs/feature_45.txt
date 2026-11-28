@@ -1,0 +1,3 @@
+﻿# Create docker-compose.yml for full stack
+
+Placeholder implementation for Create docker-compose.yml for full stack.
