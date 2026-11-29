@@ -1,0 +1,38 @@
+version: '3.8'
+
+services:
+  backend:
+    build:
+      context: .
+      dockerfile: backend/Dockerfile
+    container_name: documind_backend
+    ports:
+      - "8000:8000"
+    environment:
+      - JWT_SECRET=${JWT_SECRET}
+    volumes:
+      - ./backend:/app/backend
+      - ./chroma_db:/app/chroma_db
+    depends_on:
+      - chromadb
+
+  frontend:
+    build:
+      context: .
+      dockerfile: frontend/Dockerfile
+    container_name: documind_frontend
+    ports:
+      - "80:80"
+    depends_on:
+      - backend
+
+  chromadb:
+    image: chromadb/chroma:0.5.1
+    container_name: documind_chroma
+    ports:
+      - "8001:8000"
+    volumes:
+      - ./chroma_db:/chroma
+    environment:
+      - CHROMA_DB_IMPL=duckdb+parquet
+      - PERSIST_DIRECTORY=/chroma
