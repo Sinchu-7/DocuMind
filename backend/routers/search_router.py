@@ -17,7 +17,7 @@ class SearchResponse(BaseModel):
     top_k: int
     results: List[SearchResult]
 
-@router.get("/", response_model=SearchResponse, status_code=status.HTTP_200_OK)
+@router.get("/search", response_model=SearchResponse, status_code=status.HTTP_200_OK)
 async def search_documents(query: str = Query(..., min_length=1), top_k: int = Query(5, ge=1, le=20)):
     """Search the vector store for similar document chunks.
     

@@ -15,5 +15,5 @@ async def health_check():
 # Include routers
 app.include_router(search_router, prefix="/search", tags=["search"])
 app.include_router(auth_router, prefix="/auth", tags=["auth"])
-app.include_router(documents_router, prefix="/documents", tags=["documents"])
+app.include_router(ingest_router, prefix="/ingest", tags=["ingest"])
 app.include_router(chat_router, prefix="/chat", tags=["chat"])

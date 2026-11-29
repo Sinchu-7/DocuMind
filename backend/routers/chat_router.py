@@ -1,4 +1,4 @@
-6from fastapi import APIRouter, HTTPException
+from fastapi import APIRouter, HTTPException
 from pydantic import BaseModel
 from backend.services.rag import answer_query
 from backend.models.response import ChatResponse

@@ -1,9 +1,8 @@
-import chromadb
-from chromadb.config import Settings
+from chromadb import PersistentClient
 from typing import List, Dict, Any
 
-# Initialize ChromaDB client (in-memory for demo; can be persisted via Settings)
-_client = chromadb.Client(Settings(chroma_db_impl="duckdb+parquet", persist_directory="./chroma_db"))
+# Initialize ChromaDB client (persistent storage)
+_client = PersistentClient(path="./chroma_db")
 
 def get_collection(name: str = "documents"):
     """Retrieve or create a collection for storing document chunks."""
